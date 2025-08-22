@@ -40,7 +40,7 @@ const Footer = () => {
           {[
             { icon: <FaFacebook />, link: "https://www.facebook.com/profile.php?id=61579442159429&sk=map" },
             { icon: <FaTwitter />, link: "https://x.com/RehanMB9092" },
-            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/rehan-buddannawar-44677330a" },
+            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/rehanbuddannawar" },
             { icon: <FaInstagram />, link: "https://www.instagram.com/rehan__buddannawar?igsh=NGc5YXdzNDY5em9t&utm_source=qr" },
             { icon: <FaGithub />, link: "https://github.com/RehanBuddannawar" },
             
